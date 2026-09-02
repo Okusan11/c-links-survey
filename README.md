@@ -1,4 +1,4 @@
-# C-Links Survey Frontend
+# ReLinka Survey Frontend
 
 Salon feedback survey form frontend application.
 

@@ -1,6 +1,6 @@
 # アンケートシステム JSON送信データ構造
 
-このドキュメントは、C-Links Survey アンケートシステムがAWS API Gateway経由でLambda関数に送信するJSONデータ構造を説明します。
+このドキュメントは、ReLinka Survey アンケートシステムがAWS API Gateway経由でLambda関数に送信するJSONデータ構造を説明します。
 
 ## 概要
 
